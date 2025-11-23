@@ -1,0 +1,50 @@
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #111;
+  color: #fff;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 20px;
+}
+
+.video {
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #444;
+}
+
+.controls {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.play-btn {
+  padding: 10px 20px;
+  background: #0066ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.play-btn:hover {
+  background: #004dd1;
+}
+
+.volume-box {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.volume-slider {
+  width: 150px;
+  margin-top: 5px;
+}
